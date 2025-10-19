@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+coldcoupons.com	TRUE	/	FALSE	1999999999	CRSESSID	90d52910b6498cd3d081eb506d20e226
+coldcoupons.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+
